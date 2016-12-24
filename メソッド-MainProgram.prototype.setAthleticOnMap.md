@@ -3,7 +3,7 @@
 
 # 構文
 ```javascript
-MainProgram.prototype.setAthleticOnMap(type, blockX, blockY)
+MainProgram.prototype.setAthleticOnMap = function(type, blockX, blockY)
 ```
 
 # 引数
