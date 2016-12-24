@@ -19,9 +19,9 @@ _type_には、`coin1_type`や`firebar1_type`などのパラメータで指定�
 _blockX_、_blockY_は、ブロック単位の座標値が入ります。例えば、画面を左上端にスクロールしたとき、その画面内で最も左上の位置が(_blockX_, _blockY_)=(0, 0)です。
 
 ## typeの詳細
-_type_の値それぞれの挙動を以下の表に示します。
+各_type_の値に対する、設置される仕掛けを以下の表に示します。
 
-|type値|挙動|概要|
+|type値|主な処理|概要|
 |---:|----|----|
 |2|[[aSet|メソッド MainProgram.prototype.aSet]](_blockX_ * 32, _blockY_ * 32, **500**, _blockX_ * 32)|乗ると落ちる|
 |3|[[aSet|メソッド MainProgram.prototype.aSet]](_blockX_ * 32, _blockY_ * 32, **510**, _blockX_ * 32)|ずっと乗っていると落ちる|
