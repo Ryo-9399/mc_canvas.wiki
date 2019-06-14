@@ -40,15 +40,15 @@ co_h[i].y = blockY;
 |900|[[mSet\|メソッド MainProgram.prototype.mSet]](_blockX_ * 32, _blockY_ * 32 - 32, **2160**)|アイテム（ドリル）が出る|
 |1000|[[mSet\|メソッド MainProgram.prototype.mSet]](_blockX_ * 32, _blockY_ * 32 - 32, **2170**)|アイテム（グレネード）が出る|
 |1100|[[mSet\|メソッド MainProgram.prototype.mSet]](_blockX_ * 32, _blockY_ * 32 - 32, **2180**)|アイテム（1UP）が出る|
-|2000|[[maps|プロパティ MainProgram.prototype.maps]].[[putBGCode|メソッド MapSystem.prototype.putBGCode]](_blockX_ + _i_, _blockY_, **20**) (_i_=1～10)|右にブロック１が10個出る|
-|2100|[[maps|プロパティ MainProgram.prototype.maps]].[[putBGCode|メソッド MapSystem.prototype.putBGCode]](_blockX_ - _i_, _blockY_, **20**) (_i_=1～10)|左にブロック１が10個出る|
-|2200|[[maps|プロパティ MainProgram.prototype.maps]].[[putBGCode|メソッド MapSystem.prototype.putBGCode]](_blockX_, _blockY_ - _i_, **10**) (_i_=1～10)|上にハシゴが10個出る|
-|2300|[[maps|プロパティ MainProgram.prototype.maps]].[[putBGCode|メソッド MapSystem.prototype.putBGCode]](_blockX_, _blockY_ - _i_, **20**) (_i_=1～10)|上にブロック１が10個出る|
-|2400|[[maps|プロパティ MainProgram.prototype.maps]].[[putBGCode|メソッド MapSystem.prototype.putBGCode]](_blockX_, _blockY_ - _i_, **20**) (_i_=1～2)|上にブロック１が2個出る|
-|2500|[[maps|プロパティ MainProgram.prototype.maps]].[[putBGCode|メソッド MapSystem.prototype.putBGCode]](_blockX_ + _i_, _blockY_, **20**) (_i_=1～2)|右にブロック１が2個出る|
-|2600|[[maps|プロパティ MainProgram.prototype.maps]].[[putBGCode|メソッド MapSystem.prototype.putBGCode]](_blockX_ - _i_, _blockY_, **20**) (_i_=1～2)|左にブロック１が2個出る|
+|2000|[[maps\|プロパティ MainProgram.prototype.maps]].[[putBGCode\|メソッド MapSystem.prototype.putBGCode]](_blockX_ + _i_, _blockY_, **20**) (_i_=1～10)|右にブロック１が10個出る|
+|2100|[[maps\|プロパティ MainProgram.prototype.maps]].[[putBGCode\|メソッド MapSystem.prototype.putBGCode]](_blockX_ - _i_, _blockY_, **20**) (_i_=1～10)|左にブロック１が10個出る|
+|2200|[[maps\|プロパティ MainProgram.prototype.maps]].[[putBGCode\|メソッド MapSystem.prototype.putBGCode]](_blockX_, _blockY_ - _i_, **10**) (_i_=1～10)|上にハシゴが10個出る|
+|2300|[[maps\|プロパティ MainProgram.prototype.maps]].[[putBGCode\|メソッド MapSystem.prototype.putBGCode]](_blockX_, _blockY_ - _i_, **20**) (_i_=1～10)|上にブロック１が10個出る|
+|2400|[[maps\|プロパティ MainProgram.prototype.maps]].[[putBGCode\|メソッド MapSystem.prototype.putBGCode]](_blockX_, _blockY_ - _i_, **20**) (_i_=1～2)|上にブロック１が2個出る|
+|2500|[[maps\|プロパティ MainProgram.prototype.maps]].[[putBGCode\|メソッド MapSystem.prototype.putBGCode]](_blockX_ + _i_, _blockY_, **20**) (_i_=1～2)|右にブロック１が2個出る|
+|2600|[[maps\|プロパティ MainProgram.prototype.maps]].[[putBGCode\|メソッド MapSystem.prototype.putBGCode]](_blockX_ - _i_, _blockY_, **20**) (_i_=1～2)|左にブロック１が2個出る|
 |2700|[[aSet\|メソッド MainProgram.prototype.aSet]](_blockX_ * 32, _blockY_ * 32 - 32, **700**, _blockX_ * 32)|ジャンプ台が出る|
-|2800|[[maps|プロパティ MainProgram.prototype.maps]].[[putBGCode|メソッド MapSystem.prototype.putBGCode]](_blockX_, _blockY_ - 1, **5**)|トゲが出る|
+|2800|[[maps\|プロパティ MainProgram.prototype.maps]].[[putBGCode\|メソッド MapSystem.prototype.putBGCode]](_blockX_, _blockY_ - 1, **5**)|トゲが出る|
 |2900||周囲10マスのトゲをコインに変換|
 |3000||周囲10マスのトゲをブロック１に変換|
 |3100||周囲10マスのブロック１をコインに変換|
