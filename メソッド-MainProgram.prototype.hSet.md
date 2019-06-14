@@ -29,17 +29,17 @@ co_h[i].y = blockY;
 
 |code値|主な処理|挙動|
 |---:|----|----|
-|100|[[mSet|メソッド MainProgram.prototype.mSet]](_blockX_ * 32, _blockY_ * 32 - 32, **2000**)|コインが1枚出る|
-|200|[[mSet|メソッド MainProgram.prototype.mSet]](_blockX_ * 32, _blockY_ * 32 - 32, **2010**)<br>[[mSet|メソッド MainProgram.prototype.mSet]](_blockX_ * 32, _blockY_ * 32 - 32, **2020**)<br>[[mSet|メソッド MainProgram.prototype.mSet]](_blockX_ * 32, _blockY_ * 32 - 32, **2000**)|コインが3枚出る|
-|300|[[mSet|メソッド MainProgram.prototype.mSet]](_blockX_ * 32, _blockY_ * 32 - 32, **2100**)|アイテム（ファイヤーボール）が出る|
-|400|[[mSet|メソッド MainProgram.prototype.mSet]](_blockX_ * 32, _blockY_ * 32 - 32, **2110**)|アイテム（バリア）が出る|
-|500|[[mSet|メソッド MainProgram.prototype.mSet]](_blockX_ * 32, _blockY_ * 32 - 32, **2120**)|アイテム（タイム）が出る|
-|600|[[mSet|メソッド MainProgram.prototype.mSet]](_blockX_ * 32, _blockY_ * 32 - 32, **2130**)|アイテム（ジェット）が出る|
-|700|[[mSet|メソッド MainProgram.prototype.mSet]](_blockX_ * 32, _blockY_ * 32 - 32, **2140**)|アイテム（ヘルメット）が出る|
-|800|[[mSet|メソッド MainProgram.prototype.mSet]](_blockX_ * 32, _blockY_ * 32 - 32, **2150**)|アイテム（しっぽ）が出る|
-|900|[[mSet|メソッド MainProgram.prototype.mSet]](_blockX_ * 32, _blockY_ * 32 - 32, **2160**)|アイテム（ドリル）が出る|
-|1000|[[mSet|メソッド MainProgram.prototype.mSet]](_blockX_ * 32, _blockY_ * 32 - 32, **2170**)|アイテム（グレネード）が出る|
-|1100|[[mSet|メソッド MainProgram.prototype.mSet]](_blockX_ * 32, _blockY_ * 32 - 32, **2180**)|アイテム（1UP）が出る|
+|100|[[mSet\|メソッド MainProgram.prototype.mSet]](_blockX_ * 32, _blockY_ * 32 - 32, **2000**)|コインが1枚出る|
+|200|[[mSet\|メソッド MainProgram.prototype.mSet]](_blockX_ * 32, _blockY_ * 32 - 32, **2010**)<br>[[mSet\|メソッド MainProgram.prototype.mSet]](_blockX_ * 32, _blockY_ * 32 - 32, **2020**)<br>[[mSet\|メソッド MainProgram.prototype.mSet]](_blockX_ * 32, _blockY_ * 32 - 32, **2000**)|コインが3枚出る|
+|300|[[mSet\|メソッド MainProgram.prototype.mSet]](_blockX_ * 32, _blockY_ * 32 - 32, **2100**)|アイテム（ファイヤーボール）が出る|
+|400|[[mSet\|メソッド MainProgram.prototype.mSet]](_blockX_ * 32, _blockY_ * 32 - 32, **2110**)|アイテム（バリア）が出る|
+|500|[[mSet\|メソッド MainProgram.prototype.mSet]](_blockX_ * 32, _blockY_ * 32 - 32, **2120**)|アイテム（タイム）が出る|
+|600|[[mSet\|メソッド MainProgram.prototype.mSet]](_blockX_ * 32, _blockY_ * 32 - 32, **2130**)|アイテム（ジェット）が出る|
+|700|[[mSet\|メソッド MainProgram.prototype.mSet]](_blockX_ * 32, _blockY_ * 32 - 32, **2140**)|アイテム（ヘルメット）が出る|
+|800|[[mSet\|メソッド MainProgram.prototype.mSet]](_blockX_ * 32, _blockY_ * 32 - 32, **2150**)|アイテム（しっぽ）が出る|
+|900|[[mSet\|メソッド MainProgram.prototype.mSet]](_blockX_ * 32, _blockY_ * 32 - 32, **2160**)|アイテム（ドリル）が出る|
+|1000|[[mSet\|メソッド MainProgram.prototype.mSet]](_blockX_ * 32, _blockY_ * 32 - 32, **2170**)|アイテム（グレネード）が出る|
+|1100|[[mSet\|メソッド MainProgram.prototype.mSet]](_blockX_ * 32, _blockY_ * 32 - 32, **2180**)|アイテム（1UP）が出る|
 |2000|[[maps|プロパティ MainProgram.prototype.maps]].[[putBGCode|メソッド MapSystem.prototype.putBGCode]](_blockX_ + _i_, _blockY_, **20**) (_i_=1～10)|右にブロック１が10個出る|
 |2100|[[maps|プロパティ MainProgram.prototype.maps]].[[putBGCode|メソッド MapSystem.prototype.putBGCode]](_blockX_ - _i_, _blockY_, **20**) (_i_=1～10)|左にブロック１が10個出る|
 |2200|[[maps|プロパティ MainProgram.prototype.maps]].[[putBGCode|メソッド MapSystem.prototype.putBGCode]](_blockX_, _blockY_ - _i_, **10**) (_i_=1～10)|上にハシゴが10個出る|
@@ -47,23 +47,22 @@ co_h[i].y = blockY;
 |2400|[[maps|プロパティ MainProgram.prototype.maps]].[[putBGCode|メソッド MapSystem.prototype.putBGCode]](_blockX_, _blockY_ - _i_, **20**) (_i_=1～2)|上にブロック１が2個出る|
 |2500|[[maps|プロパティ MainProgram.prototype.maps]].[[putBGCode|メソッド MapSystem.prototype.putBGCode]](_blockX_ + _i_, _blockY_, **20**) (_i_=1～2)|右にブロック１が2個出る|
 |2600|[[maps|プロパティ MainProgram.prototype.maps]].[[putBGCode|メソッド MapSystem.prototype.putBGCode]](_blockX_ - _i_, _blockY_, **20**) (_i_=1～2)|左にブロック１が2個出る|
-|2700|[[aSet|メソッド MainProgram.prototype.aSet]](_blockX_ * 32, _blockY_ * 32 - 32, **700**, _blockX_ * 32)|ジャンプ台が出る|
+|2700|[[aSet\|メソッド MainProgram.prototype.aSet]](_blockX_ * 32, _blockY_ * 32 - 32, **700**, _blockX_ * 32)|ジャンプ台が出る|
 |2800|[[maps|プロパティ MainProgram.prototype.maps]].[[putBGCode|メソッド MapSystem.prototype.putBGCode]](_blockX_, _blockY_ - 1, **5**)|トゲが出る|
 |2900||周囲10マスのトゲをコインに変換|
 |3000||周囲10マスのトゲをブロック１に変換|
 |3100||周囲10マスのブロック１をコインに変換|
 |3200||周囲10マスのブロック４を消去|
-|3300|[[mSet|メソッド MainProgram.prototype.mSet]](_blockX_ * 32, _blockY_ * 32 - 32, **2186**)|アイテム（水平に飛ぶファイヤーボール）が出る|
-|3400|[[mSet|メソッド MainProgram.prototype.mSet]](_blockX_ * 32, _blockY_ * 32 - 32, **2187**)|アイテム（跳ねるファイヤーボール）が出る|
-|3500|[[mSet|メソッド MainProgram.prototype.mSet]](_blockX_ * 32, _blockY_ * 32 - 32, **2188**)|アイテム（ダブルファイヤーボール）が出る|
+|3300|[[mSet\|メソッド MainProgram.prototype.mSet]](_blockX_ * 32, _blockY_ * 32 - 32, **2186**)|アイテム（水平に飛ぶファイヤーボール）が出る|
+|3400|[[mSet\|メソッド MainProgram.prototype.mSet]](_blockX_ * 32, _blockY_ * 32 - 32, **2187**)|アイテム（跳ねるファイヤーボール）が出る|
+|3500|[[mSet\|メソッド MainProgram.prototype.mSet]](_blockX_ * 32, _blockY_ * 32 - 32, **2188**)|アイテム（ダブルファイヤーボール）が出る|
 |3600||右にブロック１破壊砲発射|
 |3700||左にブロック１破壊砲発射|
 |3800||上にブロック１破壊砲発射|
 |3900||下にブロック１破壊砲発射|
-|4000|[[mSet|メソッド MainProgram.prototype.mSet]](_blockX_ * 32, _blockY_ * 32 - 32, **2171**)|アイテム（グレネード5発）が出る|
-|4100|[[mSet|メソッド MainProgram.prototype.mSet]](_blockX_ * 32, _blockY_ * 32 - 32, **2172**)|アイテム（コンティニュー）が出る|
+|4000|[[mSet\|メソッド MainProgram.prototype.mSet]](_blockX_ * 32, _blockY_ * 32 - 32, **2171**)|アイテム（グレネード5発）が出る|
+|4100|[[mSet\|メソッド MainProgram.prototype.mSet]](_blockX_ * 32, _blockY_ * 32 - 32, **2172**)|アイテム（コンティニュー）が出る|
 |4200||周囲10マスにスイッチONの影響を与える|
 |4300||周囲10マスにスイッチOFFの影響を与える|
 |4400||周囲5マスにスイッチONの影響を与える|
 |4500||周囲5マスにスイッチOFFの影響を与える|
-
